@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./profile-banner.png" alt="Agujero negro y una figura plateada en el espacio, en blanco y negro" width="860" />
+  <img src="https://i.pinimg.com/1200x/7b/87/1c/7b871cee4ff324b9cc17ea028b4074ce.jpg" alt="Dos manos en arte de puntos con una carpeta azul de proyectos en el centro" width="860" />
   <h1>Hola, soy Ismael González</h1>
   <p><strong>Desarrollador de software</strong> · Backend y APIs REST</p>
   <p>Loja, Ecuador</p>
