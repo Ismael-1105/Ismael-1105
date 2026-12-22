@@ -36,7 +36,5 @@ Soy CAIO en [EtherLab](https://www.etherlab.dev/). En [Vendi](https://vendi.ec/)
 <h2 align="center">Actividad en GitHub</h2>
 
 <p align="center">
-  <a href="https://github.com/Ismael-1105#contributions">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ismael-1105&amp;theme=github-dark&amp;hide_border=true&amp;bg_color=0D1117&amp;custom_title=Contribuciones%20recientes" alt="Gráfico de contribuciones recientes de Ismael en GitHub" width="820" />
-  </a>
+  <a href="https://github.com/Ismael-1105#js-contribution-activity">Ver mis contribuciones en GitHub</a>
 </p>
